@@ -1,0 +1,11 @@
+FECHA;CLIENTE;ARTICULO;CANT;PRECIO;TIENDA
+2024-01-15;C_001;Impresora Canon;1;199,99;Centro_Plaza
+2024-01-16;C_002;Papel A4 500 hojas;10;0,50;Centro_Mall
+2024-01-16;C_003;Toner HP Negro;2;45,99;Centro_Plaza
+2024-01-17;C_001;Scanner Epson;1;149,99;Centro_Mall
+2024-01-17;C_004;Cable Ethernet 5m;3;12,99;Centro_Plaza
+2024-01-18;C_002;Hub USB 4 puertos;1;29,99;Centro_Mall
+2024-01-18;C_005;Disco SSD 500GB;1;89,99;Centro_Plaza
+2024-01-19;C_003;Memoria RAM 16GB;2;79,99;Centro_Mall
+2024-01-19;C_004;Tarjeta Micro SD;1;19,99;Centro_Plaza
+2024-01-20;C_005;Ventilador PC;1;39,99;Centro_Mall

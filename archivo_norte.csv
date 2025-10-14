@@ -1,0 +1,11 @@
+Fecha,Cliente ID,Producto,Cantidad,Precio Unitario,Region
+2023-01-15,CLI001,Laptop HP,1,899.99,Norte
+2023-01-15,CLI002,Mouse Logitech,3,25.50,Norte
+2023-01-16,CLI003,Teclado Gaming,1,75.00,Norte
+2023-01-16,CLI001,Monitor Samsung,1,299.99,Norte
+2023-01-17,CLI004,Auriculares Sony,2,129.99,Norte
+2023-01-17,CLI002,Cable HDMI,1,19.99,Norte
+2023-01-18,CLI005,Webcam Logitech,1,89.99,Norte
+2023-01-18,CLI003,Mousepad Gaming,1,24.99,Norte
+2023-01-19,CLI006,Memoria USB 32GB,2,15.99,Norte
+2023-01-19,CLI004,Adaptador USB-C,1,12.99,Norte
